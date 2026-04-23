@@ -1,0 +1,9 @@
+@import "tailwindcss";
+@layer base{
+    section{
+        @apply py-[100px] w-full flex justify-center
+    }
+}
+html,body{
+    scroll-behavior: smooth;
+}
